@@ -44,10 +44,10 @@ e de **C++**, que me permitem atuar de forma full stack quando necessário.
 
 | # | Projeto | Descrição | Tecnologias |
 |---|---------|-----------|-------------|
-| 1 | [**devtask-cli**](https://github.com/SEU-USUARIO/devtask-cli) | Gerenciador de tarefas em linha de comando, com arquitetura em camadas, persistência em JSON e testes unitários. | Python, OOP, pytest, argparse |
-| 2 | [**taskapi**](https://github.com/SEU-USUARIO/taskapi) | API REST completa de gerenciamento de tarefas: autenticação JWT/OAuth2, CRUD isolado por usuário, PostgreSQL e orquestração via Docker Compose com healthchecks. | FastAPI, SQLAlchemy, PostgreSQL, JWT, Docker, pytest |
-| 3 | [**iris-ml-api**](https://github.com/SEU-USUARIO/iris-ml-api) | API de Machine Learning que treina um modelo Random Forest (validação cruzada e métricas), serve predições via FastAPI em container e explica cada previsão em linguagem natural. | scikit-learn, Pandas, FastAPI, Docker |
-| 4 | [**rag-assistant**](https://github.com/SEU-USUARIO/rag-assistant) | Assistente RAG (Retrieval-Augmented Generation): ingestão de documentos, busca semântica, respostas com fontes citadas e respostas em **streaming (SSE)**. Funciona offline e aceita integração com LLMs (OpenAI). Inclui Nginx, CI/CD com GitHub Actions e Docker Compose. | FastAPI, vector store, embeddings, SSE, Nginx, GitHub Actions, Docker |
+| 1 | [**devtask-cli**](https://github.com/boazcarv/devtask-cli) | Gerenciador de tarefas em linha de comando, com arquitetura em camadas, persistência em JSON e testes unitários. | Python, OOP, pytest, argparse |
+| 2 | [**taskapi**](https://github.com/boazcarv/taskapi) | API REST completa de gerenciamento de tarefas: autenticação JWT/OAuth2, CRUD isolado por usuário, PostgreSQL e orquestração via Docker Compose com healthchecks. | FastAPI, SQLAlchemy, PostgreSQL, JWT, Docker, pytest |
+| 3 | [**iris-ml-api**](https://github.com/boazcarv/iris-ml-api) | API de Machine Learning que treina um modelo Random Forest (validação cruzada e métricas), serve predições via FastAPI em container e explica cada previsão em linguagem natural. | scikit-learn, Pandas, FastAPI, Docker |
+| 4 | [**rag-assistant**](https://github.com/boazcarv/rag-assistant) | Assistente RAG (Retrieval-Augmented Generation): ingestão de documentos, busca semântica, respostas com fontes citadas e respostas em **streaming (SSE)**. Funciona offline e aceita integração com LLMs (OpenAI). Inclui Nginx, CI/CD com GitHub Actions e Docker Compose. | FastAPI, vector store, embeddings, SSE, Nginx, GitHub Actions, Docker |
 
 ### Evolução dos projetos
 
